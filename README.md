@@ -15,6 +15,7 @@ I build AI-agent infrastructure and the identity and observability systems that 
 | Project | Contribution | Status |
 |---|---|---|
 | [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk), the official MCP C# SDK | [#2048](https://github.com/modelcontextprotocol/csharp-sdk/pull/2048): fix OpenTelemetry `mcp.*.operation.duration` metrics double-counting every request (fixes [#2043](https://github.com/modelcontextprotocol/csharp-sdk/issues/2043)) | Open |
+| [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) | [#2049](https://github.com/modelcontextprotocol/csharp-sdk/pull/2049): log canceled requests (such as `subscriptions/listen` disconnects) as canceled, not as handler failures (fixes [#2045](https://github.com/modelcontextprotocol/csharp-sdk/issues/2045)) | Open |
 
 ### Connect
 - LinkedIn: [sivaraman-krishnan](https://www.linkedin.com/in/sivaraman-krishnan-76661617/)
