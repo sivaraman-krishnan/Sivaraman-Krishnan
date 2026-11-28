@@ -16,6 +16,9 @@ I build AI-agent infrastructure and the identity and observability systems that 
 |---|---|---|
 | [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk), the official MCP C# SDK | [#2048](https://github.com/modelcontextprotocol/csharp-sdk/pull/2048): fix OpenTelemetry `mcp.*.operation.duration` metrics double-counting every request (fixes [#2043](https://github.com/modelcontextprotocol/csharp-sdk/issues/2043)) | Open |
 | [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) | [#2049](https://github.com/modelcontextprotocol/csharp-sdk/pull/2049): log canceled requests (such as `subscriptions/listen` disconnects) as canceled, not as handler failures (fixes [#2045](https://github.com/modelcontextprotocol/csharp-sdk/issues/2045)) | Open |
+| [serilog/serilog](https://github.com/serilog/serilog) | [#2264](https://github.com/serilog/serilog/pull/2264): report the batch being retried when `BatchingSink` shuts down, so fallback sinks receive it (fixes [#2262](https://github.com/serilog/serilog/issues/2262)) | Open |
+| [TanStack/table](https://github.com/TanStack/table) | [#6684](https://github.com/TanStack/table/pull/6684): forward `delete`/`defineProperty` in the Svelte and Vue live context proxy (fixes [#6681](https://github.com/TanStack/table/issues/6681)) | Open |
+| [linq2db/linq2db](https://github.com/linq2db/linq2db) | [#6514](https://github.com/linq2db/linq2db/pull/6514): fix Access `LIKE` escaping of bracket pairs (fixes [#6334](https://github.com/linq2db/linq2db/issues/6334)) | Open |
 
 ### Connect
 - LinkedIn: [sivaraman-krishnan](https://www.linkedin.com/in/sivaraman-krishnan-76661617/)
