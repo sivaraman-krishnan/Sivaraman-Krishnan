@@ -20,6 +20,8 @@ I build AI-agent infrastructure and the identity and observability systems that 
 | [TanStack/table](https://github.com/TanStack/table) | [#6684](https://github.com/TanStack/table/pull/6684): forward `delete`/`defineProperty` in the Svelte and Vue live context proxy (fixes [#6681](https://github.com/TanStack/table/issues/6681)) | Open |
 | [linq2db/linq2db](https://github.com/linq2db/linq2db) | [#6514](https://github.com/linq2db/linq2db/pull/6514): fix Access `LIKE` escaping of bracket pairs (fixes [#6334](https://github.com/linq2db/linq2db/issues/6334)) | Approved |
 | [dandi/dandi-archive](https://github.com/dandi/dandi-archive) | [#3070](https://github.com/dandi/dandi-archive/pull/3070): delete a dandiset's manifest files from storage when the dandiset is deleted (fixes [#2728](https://github.com/dandi/dandi-archive/issues/2728)) | Open |
+| [dandi/dandi-archive](https://github.com/dandi/dandi-archive) | [#3071](https://github.com/dandi/dandi-archive/pull/3071): remove embargo tags in one S3 call per object instead of two, the cause of a large unembargo timeout (fixes [#2579](https://github.com/dandi/dandi-archive/issues/2579)) | Open |
+| [DeepLabCut/DeepLabCut](https://github.com/DeepLabCut/DeepLabCut) | [#3606](https://github.com/DeepLabCut/DeepLabCut/pull/3606): centralize frame-key handling; fixes empty re-identification training data for videos with 10, 100 or 1000 frames (closes [#3489](https://github.com/DeepLabCut/DeepLabCut/issues/3489)) | Open |
 
 ### Connect
 - LinkedIn: [sivaraman-krishnan](https://www.linkedin.com/in/sivaraman-krishnan-76661617/)
