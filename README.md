@@ -22,6 +22,7 @@ I build AI-agent infrastructure and the identity and observability systems that 
 | [dandi/dandi-archive](https://github.com/dandi/dandi-archive) | [#3070](https://github.com/dandi/dandi-archive/pull/3070): delete a dandiset's manifest files from storage when the dandiset is deleted (fixes [#2728](https://github.com/dandi/dandi-archive/issues/2728)) | Open |
 | [dandi/dandi-archive](https://github.com/dandi/dandi-archive) | [#3071](https://github.com/dandi/dandi-archive/pull/3071): remove embargo tags in one S3 call per object instead of two, the cause of a large unembargo timeout (fixes [#2579](https://github.com/dandi/dandi-archive/issues/2579)) | Open |
 | [DeepLabCut/DeepLabCut](https://github.com/DeepLabCut/DeepLabCut) | [#3606](https://github.com/DeepLabCut/DeepLabCut/pull/3606): centralize frame-key handling; fixes empty re-identification training data for videos with 10, 100 or 1000 frames (closes [#3489](https://github.com/DeepLabCut/DeepLabCut/issues/3489)) | Open |
+| [jspsych/jsPsych](https://github.com/jspsych/jsPsych) | [#3752](https://github.com/jspsych/jsPsych/pull/3752): correct progress bar for experiments with skipped (`conditional_function`) and repeated (`loop_function`) timelines (fixes [#3351](https://github.com/jspsych/jsPsych/issues/3351)) | Open |
 
 ### Connect
 - LinkedIn: [sivaraman-krishnan](https://www.linkedin.com/in/sivaraman-krishnan-76661617/)
