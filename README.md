@@ -25,6 +25,9 @@ I build AI-agent infrastructure and the identity and observability systems that 
 | [jspsych/jsPsych](https://github.com/jspsych/jsPsych) | [#3752](https://github.com/jspsych/jsPsych/pull/3752): correct progress bar for experiments with skipped (`conditional_function`) and repeated (`loop_function`) timelines (fixes [#3351](https://github.com/jspsych/jsPsych/issues/3351)) | Open |
 | [jspsych/jsPsych](https://github.com/jspsych/jsPsych) | [#3753](https://github.com/jspsych/jsPsych/pull/3753): fix corrupted video and audio recording data when the MIME type lists several codecs (fixes [#3445](https://github.com/jspsych/jsPsych/issues/3445)) | Open |
 
+### Recognition
+- Credited as a reviewer in the [MCP C# SDK v2.4.1 release notes](https://github.com/modelcontextprotocol/csharp-sdk/releases/tag/v2.4.1), for reviewing [#2034](https://github.com/modelcontextprotocol/csharp-sdk/pull/2034).
+
 ### Connect
 - LinkedIn: [sivaraman-krishnan](https://www.linkedin.com/in/sivaraman-krishnan-76661617/)
 
